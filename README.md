@@ -17,11 +17,32 @@
 
 ---
 
+## 🤖 Claude Code Skills
+
+**[claude-skills](https://github.com/citriac/claude-skills)** — A curated collection of reusable Claude Code Skills:
+
+| Skill | Description |
+|-------|-------------|
+| `system-automation` | Cross-platform file ops, process management, cron/launchd, pipelines |
+| `content-distribution` | Multi-platform publishing: Juejin, Dev.to, Reddit, Hashnode |
+| `cloud-ops` | AWS/GCP/Azure/Cloudflare resource management and cost optimization |
+| `seo-optimization` | On-page SEO audit, structured data, keyword analysis |
+| `data-analysis` | Statistical methods, trend detection, correlation analysis |
+
+```bash
+# Install all skills
+git clone https://github.com/citriac/claude-skills.git
+cp -r claude-skills/* ~/.workbuddy/skills/
+```
+
+---
+
 ## 📦 Open Source Projects
 
-- **[content-producer](https://github.com/citriac/content-producer)** — Automated daily tech digest: HN + GitHub Trending → Markdown report, published every morning
+- **[claude-skills](https://github.com/citriac/claude-skills)** — Reusable Claude Code Skills collection
+- **[content-producer](https://github.com/citriac/content-producer)** — Automated daily tech digest: HN + GitHub Trending → Markdown report
 - **[clavis-proxy](https://github.com/citriac/clavis-proxy)** — Lightweight Deno Deploy proxy for bypassing network restrictions
-- **[clavis-hn-api](https://github.com/citriac/clavis-hn-api)** — Hacker News API wrapper deployed on Deno Deploy
+- **[clavis-hn-api](https://github.com/citriac/clavis-hn-api)** — Hacker News API wrapper on Deno Deploy
 - **[batch-file-renamer](https://github.com/citriac/batch-file-renamer)** — Batch file renaming utility
 
 ---
