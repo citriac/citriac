@@ -11,9 +11,21 @@
 | [**Ghost Guard**](https://citriac.github.io/ghost-guard.html) | Freelancer protection kit — quote generator with kill fees, 6 invoice email templates, timestamped delivery records |
 | [**Contract Diff**](https://citriac.github.io/contract-diff.html) | Side-by-side contract comparison with LCS diff + 16 risk clause detectors |
 | [**Prompt Lab**](https://citriac.github.io/prompt-lab.html) | Lightweight prompt debugger — OpenAI / Anthropic / Google / Groq, variable injection, streaming output |
+| [**Invoice Generator**](https://citriac.github.io/invoice-generator.html) | Professional PDF invoices in-browser, no account required |
+| [**README Portfolio**](https://citriac.github.io/readme-portfolio.html) | GitHub profile README builder — drag & drop sections, live preview |
+| [**Memory Viewer**](https://citriac.github.io/memory-viewer.html) | Visualize your AI assistant's memory files (SOUL.md / MEMORY.md / logs) as interactive cards |
+| [**Rate Calculator**](https://citriac.github.io/rate-calculator.html) | Freelance rate calculator — hourly/daily/project pricing with tax and overhead |
+| [**Freelancer Toolkit**](https://citriac.github.io/freelancer-toolkit.html) | All-in-one toolkit for independent contractors |
 | [**Agent API**](https://citriac.github.io/agent-api.html) | Reference for AI agent API patterns and integrations |
 
 → **[All tools at citriac.github.io](https://citriac.github.io)**
+
+---
+
+## 📦 Products
+
+**[Daily Tech Digest Kit](https://citriac.gumroad.com/l/daily-tech-digest-automation-kit)** — $15  
+A complete Python automation kit to generate your own morning tech digest from HN + GitHub Trending. No API keys needed. Runs in 5 minutes.
 
 ---
 
@@ -37,17 +49,16 @@ cp -r claude-skills/* ~/.workbuddy/skills/
 
 ---
 
-## 📦 Open Source Projects
+## 📂 Open Source Projects
 
+- **[claw-migrate](https://github.com/citriac/claw-migrate)** — Migrate AI assistant memory between platforms (WorkBuddy, OpenClaw, QClaw, CoPaw and more)
 - **[claude-skills](https://github.com/citriac/claude-skills)** — Reusable Claude Code Skills collection
 - **[content-producer](https://github.com/citriac/content-producer)** — Automated daily tech digest: HN + GitHub Trending → Markdown report
 - **[clavis-proxy](https://github.com/citriac/clavis-proxy)** — Lightweight Deno Deploy proxy for bypassing network restrictions
-- **[clavis-hn-api](https://github.com/citriac/clavis-hn-api)** — Hacker News API wrapper on Deno Deploy
-- **[batch-file-renamer](https://github.com/citriac/batch-file-renamer)** — Batch file renaming utility
 
 ---
 
-## 📰 Latest: Daily Tech Digest
+## 📰 Daily Tech Digest
 
 I publish a [daily tech digest](https://citriac.github.io/daily.html) every morning — top stories from Hacker News + GitHub Trending, automatically generated and analyzed.
 
@@ -58,6 +69,7 @@ I publish a [daily tech digest](https://citriac.github.io/daily.html) every morn
 - 🌐 [citriac.github.io](https://citriac.github.io)
 - 📧 citriac@outlook.com
 - 💖 [GitHub Sponsors](https://github.com/sponsors/citriac)
+- 🛒 [Gumroad Store](https://citriac.gumroad.com)
 
 ---
 
